@@ -31,3 +31,18 @@ backup_*.db
 *.swp
 *.swo
 *~
+
+# Arquivos de segurança e chaves
+key
+key.pub
+*.key
+encryption.key
+.env
+.env.local
+.env.*.local
+
+# Logs e arquivos temporários
+logs/
+*.log
+tmp/
+temp/

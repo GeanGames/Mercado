@@ -2,6 +2,22 @@
 
 Sistema completo de gestão para supermercados desenvolvido em Python com Streamlit. **Sistema profissional similar aos utilizados em mercados modernos**.
 
+## 🔒 Segurança e Configuração
+
+> **⚠️ IMPORTANTE:** Antes de usar o sistema, leia o **[Guia de Segurança](SECURITY.md)** para configurar chaves e proteger seus dados.
+
+### Configuração Rápida:
+```bash
+# 1. Instalar dependências
+pip install -r requirements.txt
+
+# 2. Configurar chaves de segurança
+python setup_keys.py
+
+# 3. Executar o sistema
+python run.py
+```
+
 ## ✨ Funcionalidades Avançadas
 
 ### 🏠 Dashboard Executivo
