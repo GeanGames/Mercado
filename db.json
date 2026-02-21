@@ -1,0 +1,50 @@
+{
+    "users": {
+        "admin": "admin123",
+        "caixa1": "1234",
+        "caixa2": "1234"
+    },
+    "products": [
+        {
+            "id": 1,
+            "name": "Arroz 5kg",
+            "price": 25.5
+        },
+        {
+            "id": 2,
+            "name": "Feijao 1kg",
+            "price": 8.9
+        },
+        {
+            "id": 3,
+            "name": "Macarrao 500g",
+            "price": 4.5
+        },
+        {
+            "id": 4,
+            "name": "Oleo de Soja 900ml",
+            "price": 6.8
+        },
+        {
+            "id": 5,
+            "name": "Cafe 500g",
+            "price": 18.9
+        }
+    ],
+    "sales": [
+        {
+            "date": "2026-02-20 23:37:22",
+            "caixa": "caixa1",
+            "items": [
+                {
+                    "id": 1,
+                    "name": "Arroz 5kg",
+                    "price": 25.5,
+                    "qtd": 1,
+                    "total": 25.5
+                }
+            ],
+            "total": 25.5
+        }
+    ]
+}

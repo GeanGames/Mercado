@@ -1,0 +1,9 @@
+[project]
+name = "repl-nix-workspace"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = ">=3.11"
+dependencies = [
+    "pysqlite3-binary>=0.5.4.post2",
+    "streamlit>=1.54.0",
+]
